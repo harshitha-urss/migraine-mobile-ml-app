@@ -1,0 +1,701 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Two machine learning classification projects developed during the Python Programming and Applied Machine Learning Internship at Karunadu Technologies.">
+
+    <title>Machine Learning Internship Projects | Harshitha M V</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#top" class="brand">
+                ML<span>Projects</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="#overview">Overview</a>
+                <a href="#migraine">Migraine ML</a>
+                <a href="#mobile">Mobile ML</a>
+                <a href="#workflow">Workflow</a>
+                <a href="#technology">Technology</a>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- HERO -->
+    <header class="hero">
+        <div class="container hero-content">
+
+            <div class="project-label">
+                PYTHON PROGRAMMING & APPLIED MACHINE LEARNING INTERNSHIP
+            </div>
+
+            <h1>
+                Machine Learning
+                <span>Classification Projects</span>
+            </h1>
+
+            <p class="hero-description">
+                Two practical machine learning applications developed during
+                my internship at Karunadu Technologies Pvt. Ltd., applying
+                supervised learning algorithms to healthcare-related
+                classification and mobile phone price prediction.
+            </p>
+
+            <div class="hero-actions">
+                <a class="btn" href="https://github.com/harshitha-urss/migraine-mobile-ml-app" target="_blank" rel="noopener noreferrer">
+                    View Source Code
+                </a>
+
+                <a class="btn btn-secondary" href="https://migraine-mobile-ml-app.onrender.com" target="_blank" rel="noopener noreferrer">
+                    Live Application
+                </a>
+            </div>
+
+            <div class="hero-meta">
+                <span>Karunadu Technologies Pvt. Ltd.</span>
+                <span>Python</span>
+                <span>Scikit-learn</span>
+                <span>Django</span>
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- OVERVIEW -->
+    <section id="overview" class="section">
+        <div class="container">
+
+            <div class="section-label">01 / PROJECT OVERVIEW</div>
+
+            <h2>Two Problems. One Machine Learning Journey.</h2>
+
+            <p class="section-description">
+                These internship projects demonstrate how machine learning
+                can be applied to different classification problems.
+                Both applications involve data preprocessing, algorithm
+                comparison, model evaluation and integration into a
+                Django-based web application.
+            </p>
+
+            <div class="overview-grid">
+
+                <article class="overview-card">
+                    <div class="card-number">01</div>
+                    <h3>Migraine Type Classification</h3>
+                    <p>
+                        A supervised machine learning application that
+                        predicts migraine categories using age and
+                        symptom-related information.
+                    </p>
+                    <div class="accuracy">
+                        92.50%
+                        <span>Reported test accuracy</span>
+                    </div>
+                    <a href="#migraine" class="text-link">Explore Project →</a>
+                </article>
+
+                <article class="overview-card">
+                    <div class="card-number">02</div>
+                    <h3>Mobile Phone Price Classification</h3>
+                    <p>
+                        A classification application that predicts mobile
+                        phone price categories using hardware and
+                        connectivity specifications.
+                    </p>
+                    <div class="accuracy">
+                        94.25%
+                        <span>Reported test accuracy</span>
+                    </div>
+                    <a href="#mobile" class="text-link">Explore Project →</a>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- MIGRAINE PROJECT -->
+    <section id="migraine" class="section section-alt">
+        <div class="container">
+
+            <div class="section-label">02 / PROJECT ONE</div>
+
+            <h2>Migraine Type Classification</h2>
+
+            <p class="section-description">
+                A machine learning application that classifies migraine
+                types using participant age and a range of symptom-related
+                and clinical observation features.
+            </p>
+
+            <div class="project-layout">
+
+                <div class="project-copy">
+
+                    <h3>Problem Statement</h3>
+
+                    <p>
+                        Migraine conditions can present with different
+                        symptom profiles. This project explores how
+                        supervised machine learning algorithms can
+                        identify migraine categories from structured
+                        symptom information.
+                    </p>
+
+                    <h3>Input Features</h3>
+
+                    <p>
+                        The dataset includes age, attack duration,
+                        frequency, pain location, pain character,
+                        intensity and symptoms such as nausea,
+                        vomiting, photophobia, phonophobia,
+                        visual disturbances and sensory changes.
+                    </p>
+
+                    <h3>Classification Algorithms</h3>
+
+                    <ul class="detail-list">
+                        <li>Logistic Regression</li>
+                        <li>Decision Tree Classifier</li>
+                        <li>Random Forest Classifier</li>
+                        <li>K-Nearest Neighbors (KNN)</li>
+                    </ul>
+
+                    <h3>Selected Model</h3>
+
+                    <p>
+                        Logistic Regression achieved the highest
+                        reported test accuracy among the evaluated
+                        algorithms.
+                    </p>
+
+                    <div class="result-card">
+                        <span class="result-value">92.50%</span>
+                        <span class="result-label">Reported test accuracy</span>
+                        <span class="result-model">Logistic Regression</span>
+                    </div>
+
+                </div>
+
+                <div class="project-visuals">
+
+                    <figure class="image-card">
+                        <img src="assets/mig_1.jpeg"
+                             alt="Migraine classification application interface"
+                             loading="lazy">
+                        <figcaption>Migraine Classification Interface</figcaption>
+                    </figure>
+
+                    <figure class="image-card">
+                        <img src="assets/mig_2.jpeg"
+                             alt="Migraine prediction application screen"
+                             loading="lazy">
+                        <figcaption>Migraine Prediction Interface</figcaption>
+                    </figure>
+
+                </div>
+
+            </div>
+
+            <div class="dataset-panel">
+                <h3>Dataset Overview</h3>
+
+                <p>
+                    The classification dataset contains symptom and
+                    clinical observation variables. The target variable
+                    is the migraine type.
+                </p>
+
+                <div class="tag-list">
+                    <span>Age</span>
+                    <span>Duration</span>
+                    <span>Frequency</span>
+                    <span>Intensity</span>
+                    <span>Nausea</span>
+                    <span>Photophobia</span>
+                    <span>Phonophobia</span>
+                    <span>Visual Symptoms</span>
+                    <span>Vertigo</span>
+                    <span>Other Clinical Features</span>
+                </div>
+            </div>
+
+            <p class="medical-note">
+                Educational machine learning project only.
+                Its predictions are not a substitute for professional
+                medical assessment or diagnosis.
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- MOBILE PROJECT -->
+    <section id="mobile" class="section">
+        <div class="container">
+
+            <div class="section-label">03 / PROJECT TWO</div>
+
+            <h2>Mobile Phone Price Classification</h2>
+
+            <p class="section-description">
+                A supervised classification application that predicts
+                a mobile phone's price category from its technical
+                specifications and hardware features.
+            </p>
+
+            <div class="project-layout">
+
+                <div class="project-visuals">
+
+                    <figure class="image-card">
+                        <img src="assets/mob_1.jpeg"
+                             alt="Mobile phone price classification application"
+                             loading="lazy">
+                        <figcaption>Mobile Price Prediction Interface</figcaption>
+                    </figure>
+
+                    <figure class="image-card">
+                        <img src="assets/home.jpeg"
+                             alt="Internship machine learning application home page"
+                             loading="lazy">
+                        <figcaption>Application Home Interface</figcaption>
+                    </figure>
+
+                </div>
+
+                <div class="project-copy">
+
+                    <h3>Problem Statement</h3>
+
+                    <p>
+                        Mobile phone pricing depends on several
+                        specifications, including battery capacity,
+                        processor speed, memory, camera capabilities
+                        and connectivity features.
+                    </p>
+
+                    <p>
+                        This project uses supervised learning to
+                        classify devices into four dataset-defined
+                        price categories based on their specifications.
+                    </p>
+
+                    <h3>Input Features</h3>
+
+                    <ul class="detail-list">
+                        <li>Battery capacity and processor speed</li>
+                        <li>RAM and internal memory</li>
+                        <li>Front and primary camera specifications</li>
+                        <li>Screen dimensions and pixel resolution</li>
+                        <li>Processor cores and mobile weight</li>
+                        <li>Bluetooth, Wi-Fi, 3G and 4G support</li>
+                    </ul>
+
+                    <h3>Classification Algorithms</h3>
+
+                    <ul class="detail-list">
+                        <li>Logistic Regression</li>
+                        <li>Decision Tree Classifier</li>
+                        <li>Random Forest Classifier</li>
+                        <li>K-Nearest Neighbors (KNN)</li>
+                    </ul>
+
+                    <h3>Selected Model</h3>
+
+                    <p>
+                        K-Nearest Neighbors achieved the highest
+                        reported test accuracy among the evaluated
+                        algorithms.
+                    </p>
+
+                    <div class="result-card">
+                        <span class="result-value">94.25%</span>
+                        <span class="result-label">Reported test accuracy</span>
+                        <span class="result-model">K-Nearest Neighbors</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="dataset-panel">
+                <h3>Four Price Categories</h3>
+
+                <div class="category-grid">
+                    <div class="category-card">
+                        <span>00</span>
+                        <strong>Low Cost</strong>
+                    </div>
+
+                    <div class="category-card">
+                        <span>01</span>
+                        <strong>Medium Cost</strong>
+                    </div>
+
+                    <div class="category-card">
+                        <span>02</span>
+                        <strong>High Cost</strong>
+                    </div>
+
+                    <div class="category-card">
+                        <span>03</span>
+                        <strong>Very High Cost</strong>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- MODEL COMPARISON -->
+    <section id="results" class="section section-alt">
+        <div class="container">
+
+            <div class="section-label">04 / MODEL EVALUATION</div>
+
+            <h2>Comparing Classification Algorithms</h2>
+
+            <p class="section-description">
+                The models were evaluated using an 80:20 train-test split
+                with random_state=42. The following values are the
+                reported results from the project README.
+            </p>
+
+            <div class="comparison-grid">
+
+                <div class="comparison-card">
+                    <h3>Migraine Classification</h3>
+
+                    <div class="metric-row">
+                        <span>Logistic Regression</span>
+                        <strong>92.50%</strong>
+                    </div>
+
+                    <div class="metric-row">
+                        <span>Decision Tree</span>
+                        <strong>88.75%</strong>
+                    </div>
+
+                    <div class="metric-row">
+                        <span>Random Forest</span>
+                        <strong>90.00%</strong>
+                    </div>
+
+                    <div class="metric-row">
+                        <span>KNN</span>
+                        <strong>77.50%</strong>
+                    </div>
+                </div>
+
+                <div class="comparison-card">
+                    <h3>Mobile Price Classification</h3>
+
+                    <div class="metric-row">
+                        <span>Logistic Regression</span>
+                        <strong>72.00%</strong>
+                    </div>
+
+                    <div class="metric-row">
+                        <span>Decision Tree</span>
+                        <strong>82.75%</strong>
+                    </div>
+
+                    <div class="metric-row">
+                        <span>Random Forest</span>
+                        <strong>89.00%</strong>
+                    </div>
+
+                    <div class="metric-row">
+                        <span>KNN</span>
+                        <strong>94.25%</strong>
+                    </div>
+                </div>
+
+            </div>
+
+            <p class="method-note">
+                These are results from the reported training runs.
+                Performance may vary when models are retrained.
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- SHARED WORKFLOW -->
+    <section id="workflow" class="section">
+        <div class="container">
+
+            <div class="section-label">05 / DEVELOPMENT PROCESS</div>
+
+            <h2>Machine Learning Workflow</h2>
+
+            <p class="section-description">
+                Both projects followed a structured supervised
+                machine learning development process.
+            </p>
+
+            <div class="process-grid">
+
+                <article class="process-step">
+                    <span class="step-number">01</span>
+                    <h3>Dataset Loading</h3>
+                    <p>Load the datasets and examine the available variables.</p>
+                </article>
+
+                <article class="process-step">
+                    <span class="step-number">02</span>
+                    <h3>Data Preprocessing</h3>
+                    <p>Clean data and prepare features for model training.</p>
+                </article>
+
+                <article class="process-step">
+                    <span class="step-number">03</span>
+                    <h3>Model Training</h3>
+                    <p>Train multiple supervised classification algorithms.</p>
+                </article>
+
+                <article class="process-step">
+                    <span class="step-number">04</span>
+                    <h3>Model Evaluation</h3>
+                    <p>Compare model performance using classification accuracy.</p>
+                </article>
+
+                <article class="process-step">
+                    <span class="step-number">05</span>
+                    <h3>Model Serialization</h3>
+                    <p>Save trained models and associated feature information using Joblib.</p>
+                </article>
+
+                <article class="process-step">
+                    <span class="step-number">06</span>
+                    <h3>Django Integration</h3>
+                    <p>Connect trained models to web forms and display predictions.</p>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- INTERFACE -->
+    <section class="section section-alt">
+        <div class="container">
+
+            <div class="section-label">06 / APPLICATION INTERFACE</div>
+
+            <h2>Web Application Screenshots</h2>
+
+            <p class="section-description">
+                Selected interface screenshots from the combined
+                internship application.
+            </p>
+
+            <div class="interface-grid">
+
+                <figure class="image-card">
+                    <img src="assets/login.jpeg"
+                         alt="Application login screen"
+                         loading="lazy">
+                    <figcaption>Login Interface</figcaption>
+                </figure>
+
+                <figure class="image-card">
+                    <img src="assets/home.jpeg"
+                         alt="Application home screen"
+                         loading="lazy">
+                    <figcaption>Home Interface</figcaption>
+                </figure>
+
+                <figure class="image-card">
+                    <img src="assets/mig_1.jpeg"
+                         alt="Migraine classification screen"
+                         loading="lazy">
+                    <figcaption>Migraine Classification</figcaption>
+                </figure>
+
+                <figure class="image-card">
+                    <img src="assets/mob_1.jpeg"
+                         alt="Mobile phone price classification screen"
+                         loading="lazy">
+                    <figcaption>Mobile Price Classification</figcaption>
+                </figure>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- TECHNOLOGY -->
+    <section id="technology" class="section">
+        <div class="container">
+
+            <div class="section-label">07 / TECHNOLOGY STACK</div>
+
+            <h2>Technologies Used</h2>
+
+            <p class="section-description">
+                Tools and frameworks used across the two
+                machine learning applications.
+            </p>
+
+            <div class="technology-groups">
+
+                <div class="technology-group">
+                    <h3>Programming & Web Development</h3>
+                    <div class="tag-list">
+                        <span>Python</span>
+                        <span>Django</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Bootstrap</span>
+                    </div>
+                </div>
+
+                <div class="technology-group">
+                    <h3>Machine Learning & Data Processing</h3>
+                    <div class="tag-list">
+                        <span>Scikit-learn</span>
+                        <span>Pandas</span>
+                        <span>NumPy</span>
+                        <span>Joblib</span>
+                    </div>
+                </div>
+
+                <div class="technology-group">
+                    <h3>Development & Deployment</h3>
+                    <div class="tag-list">
+                        <span>Git</span>
+                        <span>GitHub</span>
+                        <span>Render</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- INTERNSHIP OUTCOMES -->
+    <section class="section section-alt">
+        <div class="container">
+
+            <div class="section-label">08 / INTERNSHIP EXPERIENCE</div>
+
+            <h2>Practical Machine Learning Experience</h2>
+
+            <p class="section-description">
+                Developed as part of the Python Programming and
+                Applied Machine Learning Internship at
+                Karunadu Technologies Pvt. Ltd.
+            </p>
+
+            <div class="outcomes-grid">
+
+                <div class="outcome-card">
+                    <h3>Data Preparation</h3>
+                    <p>Worked with structured datasets, feature preparation and categorical encoding.</p>
+                </div>
+
+                <div class="outcome-card">
+                    <h3>Supervised Learning</h3>
+                    <p>Trained and compared multiple classification algorithms across two problems.</p>
+                </div>
+
+                <div class="outcome-card">
+                    <h3>Model Evaluation</h3>
+                    <p>Evaluated models and selected the best-performing algorithm for each application.</p>
+                </div>
+
+                <div class="outcome-card">
+                    <h3>Application Integration</h3>
+                    <p>Integrated machine learning models into a Django-based web application.</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- FINAL CTA -->
+    <section class="explore-section">
+        <div class="container">
+
+            <div class="section-label">EXPLORE THE PROJECT</div>
+
+            <h2>Explore the Source Code</h2>
+
+            <p>
+                Visit the repository to explore the machine learning
+                scripts, datasets, saved models and application
+                implementation.
+            </p>
+
+            <div class="hero-actions centered-actions">
+                <a class="btn"
+                   href="https://github.com/harshitha-urss/migraine-mobile-ml-app"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View GitHub Repository
+                </a>
+
+                <a class="btn btn-secondary"
+                   href="https://migraine-mobile-ml-app.onrender.com"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Open Live Application
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-content">
+
+            <a href="#top" class="footer-brand">
+                ML<span>Projects</span>
+            </a>
+
+            <p class="footer-author">HARSHITHA M V</p>
+
+            <p class="footer-project">
+                Python Programming & Applied Machine Learning Internship
+            </p>
+
+            <p class="footer-role">
+                AI Engineer | Generative AI | Machine Learning | Deep Learning
+            </p>
+
+            <a href="#top" class="back-to-top">Back to top ↑</a>
+
+        </div>
+    </footer>
+
+</body>
+</html>

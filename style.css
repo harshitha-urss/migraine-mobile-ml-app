@@ -990,17 +990,27 @@ a {
 }
 /* MOBILE PRICE SECTION — REMOVE EMPTY COLUMN SPACE */
 
-#mobile-ml .project-layout {
-    grid-template-columns: 1fr;
-    gap: 25px;
+/* MOBILE PRICE SECTION — FIX EMPTY SPACE */
+
+#mobile .project-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: flex-start;
 }
 
-#mobile-ml .project-visuals {
+#mobile .project-visuals {
+    width: 100%;
+    max-width: 650px;
     display: grid;
-    grid-template-columns: minmax(0, 650px);
-    justify-content: start;
+    grid-template-columns: 1fr;
 }
 
-#mobile-ml .project-copy {
+#mobile .project-copy {
+    width: 100%;
     max-width: 850px;
+}
+
+#mobile .project-copy h3:first-child {
+    margin-top: 0;
 }

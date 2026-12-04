@@ -1,4 +1,3 @@
-
 /* =========================================
    MACHINE LEARNING INTERNSHIP PROJECTS
    Premium Portfolio Design System
@@ -988,4 +987,20 @@ a {
 .explore-section .hosting-note {
     margin: 16px auto 0;
     text-align: center;
+}
+/* MOBILE PRICE SECTION — REMOVE EMPTY COLUMN SPACE */
+
+#mobile-ml .project-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+}
+
+#mobile-ml .project-visuals {
+    display: grid;
+    grid-template-columns: minmax(0, 650px);
+    justify-content: start;
+}
+
+#mobile-ml .project-copy {
+    max-width: 850px;
 }
